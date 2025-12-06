@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Recetario Encantado de Disney</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="scripts.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>El Recetario Encantado de Disney</h1>
+        <p>¡Descubre la magia de la cocina!</p>
+    </header>
+
+    <main>
+        <section id="menu-recetas">
+            <h2> ¡Selecciona tu receta Disney favorita! </h2>
+            <div class="galeria-recetas">
+                
+                <div class="tarjeta-receta" data-pelicula="ratatouille" data-color="#D85548" data-color-secundario="#F9C76B">
+                    <img src="IMG/remy1.jpg" alt="Remy">
+                    <h3> Ratatouille</h3>
+                </div>
+
+                <div class="tarjeta-receta" data-pelicula="tiana" data-color="#55a630" data-color-secundario="#ffe066"> 
+                    <img src="IMG/tiana1.0.jpg" alt="Tiana">
+                    <h3> Beignets de Tiana</h3>
+                </div>
+
+                <div class="tarjeta-receta" data-pelicula="ladamayelvagabundo" data-color="#A02020" data-color-secundario="#ffffff"> 
+                    <img src="IMG/ladamayelvagabundo1.jpg" alt="Spaghetti y Albóndigas">
+                    <h3> Spaghetti con Albóndigas</h3>
+                </div>
+
+                <div class="tarjeta-receta" data-pelicula="labellaylabestia" data-color="#2D5580" data-color-secundario="#f8d562"> 
+                    <img src="IMG/labellaylabestia1.jpg" alt="Grey Stuff (Mousse gris)">
+                    <h3> Grey Stuff (Mousse gris)</h3>
+                </div>
+
+                <div class="tarjeta-receta" data-pelicula="blancanieves" data-color="#CC0000" data-color-secundario="#f8d562"> 
+                    <img src="IMG/blancanieves1.jpg" alt="Manzana Caramelizada">
+                    <h3> Manzana Caramelizada</h3>
+                </div>
+
+                <div class="tarjeta-receta" data-pelicula="alicia" data-color="#336699" data-color-secundario="#FFD700"> 
+                    <img src="IMG/aliciaenelpaisdelasmaravillas1.jpg" alt="Pastel Eat Me">
+                    <h3> Pastel "Eat Me"</h3>
+                </div>
+
+                <div class="tarjeta-receta" data-pelicula="cenicienta" data-color="#00AEEF" data-color-secundario="#FF8C00"> 
+                    <img src="IMG/cenicienta1.jpg" alt="Crema de Calabaza">
+                    <h3> Crema de Calabaza</h3>
+                </div>
+
+                <div class="tarjeta-receta" data-pelicula="aladdin" data-color="#6A5ACD" data-color-secundario="#f8d562"> 
+                    <img src="IMG/aladin1.0.jpg" alt="Baklava">
+                    <h3> Baklava</h3>
+                </div>
+                
+                <div class="tarjeta-receta" data-pelicula="mulan" data-color="#790203" data-color-secundario="#F0E68C"> 
+                    <img src="IMG/mulan1.0.jpg" alt="Dumplings"> 
+                    <h3> Dumplings</h3>
+                </div>
+
+                <div class="tarjeta-receta" data-pelicula="moana" data-color="#008080" data-color-secundario="#ea9caf"> 
+                    <img src="IMG/moana1.0.jpg" alt="Cerdo Asado">
+                    <h3> Cerdo Asado Estilo Isla</h3>
+                </div>
+
+                <div class="tarjeta-receta" data-pelicula="toystory" data-color="#FF4500" data-color-secundario="#77c4fc"> 
+                    <img src="IMG/toystory1.0.jpg" alt="Pizza de Pizza Planet">
+                    <h3> Pizza de Pizza Planet</h3>
+                </div>
+
+                <div class="tarjeta-receta" data-pelicula="winniethepooh" data-color="#FFD700" data-color-secundario="#664816"> 
+                    <img src="IMG/winniethepooh1.jpg" alt="Galletas de Miel">
+                    <h3> Galletas de Miel</h3>
+                </div>
+
+                <div class="tarjeta-receta" data-pelicula="aristogatos" data-color="#C70039" data-color-secundario="#FFC300"> 
+                    <img src="IMG/aristogatos1.jpg" alt="Crêpes">
+                    <h3> Crêpes</h3>
+                </div>
+
+                <div class="tarjeta-receta" data-pelicula="peterpan" data-color="#006400" data-color-secundario="#FFD700"> 
+                    <img src="IMG/peterpan1.jpg" alt="Scones">
+                    <h3> Scones</h3>
+                </div>
+
+                <div class="tarjeta-receta" data-pelicula="librodelaselva" data-color="#556B2F" data-color-secundario="#F0E68C"> 
+                    <img src="IMG/librodelaselva1.jpg" alt="Plátanos Glaseados">
+                    <h3> Plátanos Glaseados</h3>
+                </div>
+
+                <div class="tarjeta-receta" data-pelicula="coco" data-color="#FF5733" data-color-secundario="#FFC300"> 
+                    <img src="IMG/coco2.0.jpg" alt="Pan de Muerto">
+                    <h3> Pan de Muerto</h3>
+                </div>
+
+                <div class="tarjeta-receta" data-pelicula="valiente" data-color="#30475e" data-color-secundario="#FFC300"> 
+                    <img src="IMG/merida1.jpg" alt="Tartas Escocesas">
+                    <h3> Tartas Escocesas</h3>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="detalle-receta" class="oculto">
+            <button id="cerrar-detalle" class="btn-volver">← Volver al Menú</button>
+
+            <h2 id="titulo-receta-detalle"></h2>
+            
+            <div class="header-detalle">
+                <img id="imagen-detalle" src="" alt="Imagen de la receta" class="imagen-detalle-receta">
+                <p id="descripcion-detalle">Descripción de la receta.</p>
+            </div>
+
+
+            <div class="tabs">
+                <button class="tab-button active" data-tab="ingredientes"> Ingredientes</button>
+                <button class="tab-button" data-tab="pasos"> Preparación Paso a Paso</button>
+            </div>
+
+            <div class="contenido-receta">
+                
+                <div id="tab-ingredientes" class="tab-content active">
+                    <div class="lista-ingredientes">
+                        <h4>Lista de Ingredientes</h4>
+                        <ul id="lista-ingredientes-salsa"></ul>
+                        <ul id="lista-ingredientes-verduras"></ul>
+                        <ul id="lista-ingredientes-vinagreta"></ul>
+                    </div>
+                </div>
+
+                <div id="tab-pasos" class="tab-content oculto">
+                    <ol id="lista-pasos"></ol>
+                </div>
+            </div>
+            
+        </section>
+    </main>
+
+    <footer>
+        <p> Recetario con magia Disney</p>
+    </footer>
+</body>
+</html>
